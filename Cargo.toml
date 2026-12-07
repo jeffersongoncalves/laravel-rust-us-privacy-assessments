@@ -1,0 +1,20 @@
+[package]
+name = "laravel-rust-us-privacy-assessments"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Data protection assessments under the US state privacy laws for Laravel for Rust: benefits weighed against scored risks with LINDDUN threats and residual risk, approval, periodic review and candidates that need one"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-assessments"
+keywords = ["laravel", "privacy", "us-privacy", "risk-assessment", "compliance"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-us-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy" }
+laravel-rust-us-privacy-notices = { git = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-notices" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
