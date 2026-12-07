@@ -2,6 +2,10 @@
 
 # Laravel Rust US Privacy Assessments
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-us-privacy-assessments?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-assessments/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-us-privacy-assessments/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-assessments/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-us-privacy-assessments?style=flat-square)](LICENSE.md)
+
 Data protection assessments under the US state privacy laws for [Laravel for Rust](https://laravel.com/rust). The state laws require one for processing that presents a heightened risk of harm to consumers: targeted advertising, sale of personal data, profiling and sensitive data. For each one the crate lets you:
 
 - describe the processing, its benefits, and its necessity and proportionality;
