@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-us-privacy-assessments"
+name = "jeffersongoncalves-laravel-rust-us-privacy-assessments"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -8,10 +8,13 @@ license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-assessments"
 keywords = ["laravel", "privacy", "us-privacy", "risk-assessment", "compliance"]
 
+[lib]
+name = "laravel_rust_us_privacy_assessments"
+
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
-laravel-rust-us-privacy = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy" }
-laravel-rust-us-privacy-notices = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-notices" }
+jeffersongoncalves-laravel-rust-us-privacy = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy" }
+jeffersongoncalves-laravel-rust-us-privacy-notices = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-notices" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
