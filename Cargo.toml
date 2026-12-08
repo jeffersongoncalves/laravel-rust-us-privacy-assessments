@@ -10,8 +10,8 @@ keywords = ["laravel", "privacy", "us-privacy", "risk-assessment", "compliance"]
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
-laravel-rust-us-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy" }
-laravel-rust-us-privacy-notices = { git = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-notices" }
+laravel-rust-us-privacy = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy" }
+laravel-rust-us-privacy-notices = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-notices" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
